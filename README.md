@@ -1,0 +1,1 @@
+# ninzas-poll-automator
